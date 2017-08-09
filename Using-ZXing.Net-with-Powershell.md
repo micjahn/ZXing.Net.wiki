@@ -1,5 +1,3 @@
-# Using ZXing.Net with Powershell
-
 You can use the ZXing barcode reader from the powershell.
 The following snippet shows one way to decode a barcode bitmap.
 
