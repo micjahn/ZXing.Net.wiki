@@ -10,6 +10,8 @@ All assemblies (dll) from the directory "interop" have to be in the search path 
 and others have to find it. The easiest way is to place the zxing.dll, zxing.interop.dll and register.cmd 
 in the Windows directory (C:\Windows) and execute the script from there.
 
+Now create a new module in your VBA project and add a reference to the ZXing.Net component.
+
 Here are some code snippets for the most common tasks which can be uses in a VBA module:
 
 ```
